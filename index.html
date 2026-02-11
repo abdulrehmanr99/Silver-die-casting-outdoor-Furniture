@@ -1,0 +1,1158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Victorian | Luxury Die-Cast Designer Portfolio</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --gold: #d4af37;
+  --gold-light: #f7e8c3;
+  --silver: #c0c0c0;
+  --silver-light: #e8e8e8;
+  --black: #111111;
+  --black-light: #2a2a2a;
+  --bronze: #cd7f32;
+  --copper: #b87333;
+  --gradient-metal: linear-gradient(135deg, #d4af37, #c0c0c0, #111111, #b87333);
+  --gradient-dark: linear-gradient(135deg, #0a0a0a, #1a1a1a, #2a2a2a);
+  --gradient-light: linear-gradient(135deg, #222222, #333333, #444444);
+  --shadow-heavy: 0 25px 50px rgba(0,0,0,0.5);
+  --shadow-medium: 0 15px 35px rgba(0,0,0,0.3);
+  --shadow-light: 0 8px 20px rgba(0,0,0,0.2);
+  --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  background: var(--gradient-dark);
+  color: #fff;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* Metallic Background Pattern */
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: 
+    radial-gradient(circle at 20% 80%, rgba(212, 175, 55, 0.03) 0%, transparent 20%),
+    radial-gradient(circle at 80% 20%, rgba(192, 192, 192, 0.02) 0%, transparent 20%),
+    radial-gradient(circle at 40% 40%, rgba(17, 17, 17, 0.05) 0%, transparent 30%),
+    radial-gradient(circle at 60% 60%, rgba(205, 127, 50, 0.02) 0%, transparent 25%);
+  z-index: -1;
+  pointer-events: none;
+}
+
+/* Metallic Floating Elements */
+.metallic-elements {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  pointer-events: none;
+}
+
+.metal-shape {
+  position: absolute;
+  border-radius: 50%;
+  opacity: 0.08;
+  filter: blur(40px);
+  animation: floatMetal 25s infinite ease-in-out;
+}
+
+.metal-shape:nth-child(1) {
+  width: 300px;
+  height: 300px;
+  background: var(--gold);
+  top: 10%;
+  left: 5%;
+  animation-delay: 0s;
+}
+
+.metal-shape:nth-child(2) {
+  width: 250px;
+  height: 250px;
+  background: var(--silver);
+  top: 60%;
+  right: 10%;
+  animation-delay: -5s;
+}
+
+.metal-shape:nth-child(3) {
+  width: 350px;
+  height: 350px;
+  background: var(--bronze);
+  bottom: 10%;
+  left: 15%;
+  animation-delay: -10s;
+}
+
+.metal-shape:nth-child(4) {
+  width: 200px;
+  height: 200px;
+  background: var(--copper);
+  top: 20%;
+  right: 20%;
+  animation-delay: -15s;
+}
+
+@keyframes floatMetal {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(30px, -40px) rotate(90deg);
+  }
+  50% {
+    transform: translate(-20px, 30px) rotate(180deg);
+  }
+  75% {
+    transform: translate(40px, 20px) rotate(270deg);
+  }
+}
+
+/* ---------- HEADER ---------- */
+header{
+  text-align: center;
+  padding: 80px 20px 60px;
+  background: linear-gradient(rgba(10, 10, 10, 0.9), rgba(10, 10, 10, 0.95)), 
+              url('https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=2070');
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--gradient-metal);
+}
+
+.header-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2;
+  animation: fadeInDown 1s ease;
+}
+
+header h1{
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  background: var(--gradient-metal);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  position: relative;
+  display: inline-block;
+  text-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+header h1::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 200px;
+  height: 4px;
+  background: var(--gradient-metal);
+  border-radius: 2px;
+}
+
+header p{
+  max-width: 800px;
+  margin: 25px auto 30px;
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.6;
+}
+
+.metal-tags {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.metal-tag {
+  background: rgba(212, 175, 55, 0.1);
+  backdrop-filter: blur(10px);
+  padding: 12px 25px;
+  border-radius: 50px;
+  font-weight: 500;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  transition: var(--transition);
+  color: var(--gold-light);
+}
+
+.metal-tag:hover {
+  transform: translateY(-5px);
+  background: rgba(212, 175, 55, 0.2);
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+/* ---------- SLIDER ---------- */
+.slider-container {
+  max-width: 1300px;
+  margin: 80px auto;
+  padding: 0 20px;
+  position: relative;
+}
+
+.slider-title {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: var(--gold-light);
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.slider-title::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 120px;
+  height: 4px;
+  background: var(--gradient-metal);
+  border-radius: 2px;
+}
+
+.slider{
+  display: flex;
+  overflow-x: auto;
+  gap: 30px;
+  padding: 30px;
+  scroll-snap-type: x mandatory;
+  background: rgba(20, 20, 20, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 25px;
+  box-shadow: var(--shadow-medium);
+  position: relative;
+}
+.slider::-webkit-scrollbar{
+  height: 10px;
+  background: rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+}
+.slider::-webkit-scrollbar-thumb{
+  background: var(--gradient-metal);
+  border-radius: 5px;
+}
+
+.slider-item {
+  scroll-snap-align: center;
+  min-width: 350px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: var(--shadow-heavy);
+  animation: float 8s ease-in-out infinite;
+  transition: var(--transition);
+}
+
+.slider-item:hover {
+  transform: translateY(-15px) scale(1.02);
+}
+
+.slider-item img{
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.slider-item:hover img {
+  transform: scale(1.1);
+}
+
+.slider-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.9));
+  color: white;
+  padding: 25px;
+  font-weight: 600;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.caption-icon {
+  font-size: 1.5rem;
+  color: var(--gold);
+}
+
+@keyframes float{
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+/* ---------- SECTIONS ---------- */
+.sections-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section{
+  margin: 70px auto;
+  padding: 50px 40px;
+  border-radius: 25px;
+  background: rgba(30, 30, 30, 0.7);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow-medium);
+  animation: fadeUp 1.2s ease forwards;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: var(--transition);
+}
+
+section:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-heavy);
+  border-color: rgba(212, 175, 55, 0.2);
+}
+
+section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--gradient-metal);
+}
+
+@keyframes fadeUp{
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: var(--gold-light);
+  position: relative;
+}
+
+h2::after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 80px;
+  height: 4px;
+  background: var(--gradient-metal);
+  border-radius: 2px;
+}
+
+h2 i{
+  color: var(--gold);
+  font-size: 2rem;
+  background: rgba(212, 175, 55, 0.1);
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  animation: iconPulse 3s infinite;
+  transition: var(--transition);
+}
+
+section:hover h2 i {
+  transform: rotate(15deg) scale(1.1);
+  background: rgba(212, 175, 55, 0.2);
+}
+
+@keyframes iconPulse{
+  0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.4); }
+  50% { transform: scale(1.05); }
+  70% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0); }
+  100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); }
+}
+
+/* Content Styles */
+.content-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.content-block {
+  background: rgba(40, 40, 40, 0.5);
+  padding: 30px;
+  border-radius: 15px;
+  border-left: 4px solid var(--gold);
+  transition: var(--transition);
+}
+
+.content-block:hover {
+  transform: translateX(10px);
+  background: rgba(212, 175, 55, 0.05);
+}
+
+ul{
+  list-style: none;
+  padding: 0;
+}
+
+li{
+  margin: 20px 0;
+  padding: 15px 15px 15px 60px;
+  position: relative;
+  background: rgba(50, 50, 50, 0.3);
+  border-radius: 12px;
+  border-left: 4px solid transparent;
+  transition: var(--transition);
+}
+
+li:hover {
+  transform: translateX(10px);
+  background: rgba(212, 175, 55, 0.05);
+  border-left-color: var(--gold);
+}
+
+li::before{
+  content: "\f0c5";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--gold);
+  font-size: 1.3rem;
+  animation: iconPulse 3s infinite;
+}
+
+/* Special Q&A Styling */
+.qa-section li {
+  background: rgba(40, 40, 40, 0.5);
+  border-left: 4px solid var(--silver);
+}
+
+.qa-section li:hover {
+  border-left-color: var(--gold);
+}
+
+.qa-question {
+  font-weight: 600;
+  color: var(--gold-light);
+  margin-bottom: 8px;
+  display: block;
+}
+
+.qa-answer {
+  color: rgba(255, 255, 255, 0.8);
+  display: block;
+}
+
+/* Metal Finishes Display */
+.metal-finishes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.metal-finish {
+  background: rgba(40, 40, 40, 0.5);
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: var(--transition);
+  border: 2px solid transparent;
+}
+
+.metal-finish:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-light);
+}
+
+.metal-finish.gold {
+  border-color: var(--gold);
+}
+
+.metal-finish.silver {
+  border-color: var(--silver);
+}
+
+.metal-finish.black {
+  border-color: var(--black);
+}
+
+.metal-finish.bronze {
+  border-color: var(--bronze);
+}
+
+.metal-icon {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.metal-finish.gold .metal-icon { color: var(--gold); }
+.metal-finish.silver .metal-icon { color: var(--silver); }
+.metal-finish.black .metal-icon { color: var(--black); }
+.metal-finish.bronze .metal-icon { color: var(--bronze); }
+
+.metal-name {
+  font-weight: 600;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+/* ---------- FOOTER ---------- */
+footer{
+  background: linear-gradient(135deg, #0a0a0a, #1a1a1a);
+  color: #fff;
+  padding: 80px 20px 40px;
+  margin-top: 100px;
+  position: relative;
+}
+
+footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--gradient-metal);
+}
+
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+}
+
+.footer-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.6rem;
+  margin-bottom: 30px;
+  color: var(--gold);
+  position: relative;
+  padding-bottom: 10px;
+}
+
+.footer-section h3::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: var(--gradient-metal);
+}
+
+.contact-info {
+  list-style: none;
+}
+
+.contact-info li {
+  margin: 22px 0;
+  display: flex;
+  align-items: center;
+  transition: transform 0.3s ease;
+  background: transparent;
+  border-left: none;
+  padding: 0;
+}
+
+.contact-info li:hover {
+  transform: translateX(10px);
+}
+
+.contact-info i {
+  width: 50px;
+  height: 50px;
+  background: rgba(212, 175, 55, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 20px;
+  color: var(--gold);
+  font-size: 1.3rem;
+  transition: var(--transition);
+}
+
+.contact-info li:hover i {
+  background: rgba(212, 175, 55, 0.2);
+  transform: scale(1.1);
+}
+
+.contact-info p {
+  color: #ddd;
+  font-size: 1.05rem;
+}
+
+.consultation-cta {
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.1), rgba(192, 192, 192, 0.1));
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  margin-top: 20px;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.consultation-cta h4 {
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  color: var(--gold);
+}
+
+.consultation-btn {
+  display: inline-block;
+  background: var(--gradient-metal);
+  color: white;
+  padding: 16px 40px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 20px;
+  transition: var(--transition);
+  border: none;
+  font-size: 1.1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.consultation-btn:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.copyright {
+  text-align: center;
+  margin-top: 60px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+/* Animation for sections */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeInDown 0.8s ease forwards;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 2.5rem;
+  }
+  
+  header p {
+    font-size: 1.1rem;
+  }
+  
+  .slider-item {
+    min-width: 300px;
+  }
+  
+  section {
+    padding: 35px 25px;
+    margin: 50px auto;
+  }
+  
+  h2 {
+    font-size: 1.9rem;
+  }
+  
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .metal-tags {
+    gap: 15px;
+  }
+  
+  .metal-tag {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 480px) {
+  header {
+    padding: 60px 15px 40px;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+  }
+  
+  .slider-title {
+    font-size: 2rem;
+  }
+  
+  .slider-item {
+    min-width: 260px;
+  }
+  
+  h2 {
+    font-size: 1.7rem;
+  }
+  
+  h2 i {
+    width: 60px;
+    height: 60px;
+    font-size: 1.7rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Metallic Floating Elements -->
+<div class="metallic-elements">
+  <div class="metal-shape"></div>
+  <div class="metal-shape"></div>
+  <div class="metal-shape"></div>
+  <div class="metal-shape"></div>
+</div>
+
+<header>
+  <div class="header-content">
+    <h1><i class="fas fa-fire"></i> The Victorian – Designer Portfolio <i class="fas fa-fire"></i></h1>
+    <p>Showcasing premium handcrafted die-cast products in luxury finishes to attract high-end clients worldwide.</p>
+    <div class="metal-tags">
+      <span class="metal-tag"><i class="fas fa-gem"></i> Premium Die-Casting</span>
+      <span class="metal-tag"><i class="fas fa-crown"></i> Luxury Finishes</span>
+      <span class="metal-tag"><i class="fas fa-award"></i> Lifetime Guarantee</span>
+      <span class="metal-tag"><i class="fas fa-hands"></i> Customizable Parts</span>
+    </div>
+  </div>
+</header>
+
+<!-- PRODUCT SLIDER -->
+<div class="slider-container">
+  <h2 class="slider-title">Our Premium Metal Collections</h2>
+  <div class="slider">
+    <div class="slider-item">
+      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2070" alt="Die-casting Silver White">
+      <div class="slider-caption">
+        <span>Silver White Finish</span>
+        <i class="fas fa-star caption-icon"></i>
+      </div>
+    </div>
+    <div class="slider-item">
+      <img src="https://images.unsplash.com/photo-1601924638867-3ec4e8b0b0b4?q=80&w=2069" alt="Die-casting Golden">
+      <div class="slider-caption">
+        <span>Golden Luxury Finish</span>
+        <i class="fas fa-crown caption-icon"></i>
+      </div>
+    </div>
+    <div class="slider-item">
+      <img src="https://images.unsplash.com/photo-1588854337115-1c67d9247e4d?q=80&w=2070" alt="Die-casting Black">
+      <div class="slider-caption">
+        <span>Matte Black Edition</span>
+        <i class="fas fa-moon caption-icon"></i>
+      </div>
+    </div>
+    <div class="slider-item">
+      <img src="https://images.unsplash.com/photo-1604014237800-1c9102c219da?q=80&w=2070" alt="Die-casting Silver">
+      <div class="slider-caption">
+        <span>Brushed Silver</span>
+        <i class="fas fa-gem caption-icon"></i>
+      </div>
+    </div>
+    <div class="slider-item">
+      <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=2058" alt="Die-casting Bronze">
+      <div class="slider-caption">
+        <span>Antique Bronze</span>
+        <i class="fas fa-landmark caption-icon"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="sections-container">
+  <!-- Metal Finishes Section -->
+  <section class="fade-in">
+    <h2><i class="fa-solid fa-gem"></i>Premium Metal Finishes</h2>
+    
+    <div class="metal-finishes">
+      <div class="metal-finish gold">
+        <div class="metal-icon"><i class="fas fa-crown"></i></div>
+        <div class="metal-name">Golden Finish</div>
+        <p>24K gold-plated luxury with mirror polish</p>
+      </div>
+      <div class="metal-finish silver">
+        <div class="metal-icon"><i class="fas fa-gem"></i></div>
+        <div class="metal-name">Silver Finish</div>
+        <p>Brushed stainless steel with corrosion resistance</p>
+      </div>
+      <div class="metal-finish black">
+        <div class="metal-icon"><i class="fas fa-moon"></i></div>
+        <div class="metal-name">Matte Black</div>
+        <p>Powder-coated finish for modern elegance</p>
+      </div>
+      <div class="metal-finish bronze">
+        <div class="metal-icon"><i class="fas fa-landmark"></i></div>
+        <div class="metal-name">Antique Bronze</div>
+        <p>Patina finish with timeless character</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- How To Make Section -->
+  <section class="fade-in">
+    <h2><i class="fa-solid fa-industry"></i>Manufacturing Process</h2>
+    
+    <div class="content-grid">
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Precision Die-Casting</h3>
+        <p>Using premium die-casting techniques with high-precision molds to create flawless metal components with intricate details.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Surface Finishing</h3>
+        <p>Multi-stage polishing and finishing processes to achieve metallic sheen, from brushed textures to mirror-like surfaces.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Protective Coatings</h3>
+        <p>Application of advanced protective coatings for enhanced durability, scratch resistance, and long-lasting beauty.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Custom Assembly</h3>
+        <p>Assembly of optional components like legs, handles, or glass tables according to client specifications.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Where To Display Section -->
+  <section class="fade-in">
+    <h2><i class="fa-solid fa-location-dot"></i>Display & Placement</h2>
+    
+    <div class="content-grid">
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Commercial Spaces</h3>
+        <ul>
+          <li>Designer studios and exhibition displays</li>
+          <li>Premium client offices and corporate showrooms</li>
+          <li>Luxury hotel lobbies and resort interiors</li>
+        </ul>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Digital Presence</h3>
+        <ul>
+          <li>Online portfolios and virtual galleries</li>
+          <li>E-commerce platforms for direct sales</li>
+          <li>Social media showcases for brand visibility</li>
+        </ul>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Residential Settings</h3>
+        <ul>
+          <li>High-end apartment feature pieces</li>
+          <li>Luxury villa statement furniture</li>
+          <li>Executive penthouse decor elements</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Client Q&A Section -->
+  <section class="fade-in qa-section">
+    <h2><i class="fa-solid fa-question-circle"></i>Client Questions & Answers</h2>
+    
+    <ul>
+      <li>
+        <span class="qa-question">Why should I choose The Victorian over other manufacturers?</span>
+        <span class="qa-answer">We offer exclusive handcrafted designs, premium materials, and personalized service with lifetime craftsmanship guarantee.</span>
+      </li>
+      <li>
+        <span class="qa-question">Are the products fully customizable?</span>
+        <span class="qa-answer">Yes, we offer optional legs, handles, glass tables, and can mix colors or materials based on your requirements.</span>
+      </li>
+      <li>
+        <span class="qa-question">How durable are the metal finishes?</span>
+        <span class="qa-answer">Our lifetime-tested coatings ensure long-lasting shine and protection against wear, corrosion, and environmental factors.</span>
+      </li>
+      <li>
+        <span class="qa-question">What customization options are available?</span>
+        <span class="qa-answer">Choose from silver, gold, black, or combination finishes with optional legs, hands, or glass table components.</span>
+      </li>
+      <li>
+        <span class="qa-question">What is your production timeline?</span>
+        <span class="qa-answer">Standard products ship in 2-3 weeks; custom orders require 4-6 weeks for precision craftsmanship.</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Guarantee Section -->
+  <section class="fade-in">
+    <h2><i class="fa-solid fa-shield-alt"></i>Quality Guarantee</h2>
+    
+    <div class="content-grid">
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Lifetime Craftsmanship</h3>
+        <p>All our die-cast products come with a lifetime craftsmanship guarantee, ensuring durability and satisfaction.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Precision Engineering</h3>
+        <p>Each piece is precision-made using advanced die-casting technology and hand-finished to perfection.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Quality Testing</h3>
+        <p>Rigorous testing for durability, finish integrity, and structural stability before delivery.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Client Confidence</h3>
+        <p>Full confidence in quality, aesthetics, and long-term satisfaction with our premium metal products.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customizable Parts Section -->
+  <section class="fade-in">
+    <h2><i class="fa-solid fa-random"></i>Customizable Components</h2>
+    
+    <div class="content-grid">
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Optional Legs & Bases</h3>
+        <p>Choose from various leg designs including tapered, cylindrical, or decorative bases to match your interior style.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Handle & Grip Options</h3>
+        <p>Custom handles in matching or contrasting finishes for cabinets, drawers, and furniture pieces.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Glass Table Tops</h3>
+        <p>Tempered glass table tops in various shapes and thicknesses to complement metal bases.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Finish Combinations</h3>
+        <p>Mix and match metal finishes for a unique look, such as gold accents on silver bases or bronze highlights.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marketing Strategy Section -->
+  <section class="fade-in">
+    <h2><i class="fa-solid fa-bullhorn"></i>Marketing Excellence</h2>
+    
+    <div class="content-grid">
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Exclusivity Focus</h3>
+        <p>Highlight handcrafted craftsmanship and limited edition pieces across all marketing channels.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Visual Storytelling</h3>
+        <p>Use engaging animated sliders and high-quality visuals to capture client attention instantly.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Upselling Strategy</h3>
+        <p>Showcase multiple finishes and optional customizations to increase order value and client satisfaction.</p>
+      </div>
+      
+      <div class="content-block">
+        <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--gold);">Client Testimonials</h3>
+        <p>Feature success stories and portfolio highlights to build trust and demonstrate real-world applications.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <div class="footer-section">
+      <h3>Contact Information</h3>
+      <ul class="contact-info">
+        <li>
+          <i class="fa-solid fa-envelope"></i>
+          <div>
+            <p style="font-weight: 600; color: var(--gold);">Email</p>
+            <p>directorthevictorianltd@gmail.com</p>
+          </div>
+        </li>
+        <li>
+          <i class="fa-solid fa-phone"></i>
+          <div>
+            <p style="font-weight: 600; color: var(--gold);">Phone</p>
+            <p>(+92) 334-207 3755</p>
+          </div>
+        </li>
+        <li>
+          <i class="fa-solid fa-clock"></i>
+          <div>
+            <p style="font-weight: 600; color: var(--gold);">Business Hours</p>
+            <p>Mon–Sat | 9:00 AM – 7:00 PM</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h3>Our Expertise</h3>
+      <ul class="contact-info">
+        <li><i class="fa-solid fa-check"></i><p>Premium Die-Casting</p></li>
+        <li><i class="fa-solid fa-check"></i><p>Luxury Metal Finishes</p></li>
+        <li><i class="fa-solid fa-check"></i><p>Customizable Components</p></li>
+        <li><i class="fa-solid fa-check"></i><p>Architectural Metalwork</p></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <div class="consultation-cta">
+        <h4><i class="fa-solid fa-comments"></i> Free Design Consultation</h4>
+        <p>Book a complimentary consultation with our design experts to discuss your custom metal project</p>
+        <a href="mailto:directorthevictorianltd@gmail.com?subject=Design Consultation Request" class="consultation-btn">
+          Schedule Now <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright">
+    <p>© 2023 The Victorian Ltd. | Premium Metal Design & Manufacturing | All Rights Reserved</p>
+    <p>Crafted with <i class="fas fa-heart" style="color: var(--gold);"></i> for exceptional metal artistry</p>
+  </div>
+</footer>
+
+<script>
+// Simple animations on scroll
+document.addEventListener('DOMContentLoaded', function() {
+  const fadeElements = document.querySelectorAll('.fade-in');
+  
+  const fadeInOnScroll = function() {
+    fadeElements.forEach(element => {
+      const elementTop = element.getBoundingClientRect().top;
+      const windowHeight = window.innerHeight;
+      
+      if (elementTop < windowHeight - 100) {
+        element.style.opacity = '1';
+        element.style.transform = 'translateY(0)';
+      }
+    });
+  };
+  
+  // Set initial state
+  fadeElements.forEach(element => {
+    element.style.opacity = '0';
+    element.style.transform = 'translateY(30px)';
+    element.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+  });
+  
+  // Check on load and scroll
+  fadeInOnScroll();
+  window.addEventListener('scroll', fadeInOnScroll);
+  
+  // Auto-scroll for slider
+  const slider = document.querySelector('.slider');
+  let isPaused = false;
+  
+  slider.addEventListener('mouseenter', () => {
+    isPaused = true;
+  });
+  
+  slider.addEventListener('mouseleave', () => {
+    isPaused = false;
+  });
+  
+  // Manual slider animation
+  setInterval(() => {
+    if (!isPaused && slider.firstElementChild) {
+      const firstItem = slider.firstElementChild;
+      slider.style.transition = 'transform 0.8s ease';
+      slider.style.transform = `translateX(-${firstItem.offsetWidth + 30}px)`;
+      
+      setTimeout(() => {
+        slider.style.transition = 'none';
+        slider.appendChild(firstItem);
+        slider.style.transform = 'translateX(0)';
+      }, 800);
+    }
+  }, 4000);
+  
+  // Smooth scrolling for anchor links
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      
+      const targetId = this.getAttribute('href');
+      if (targetId === '#') return;
+      
+      const targetElement = document.querySelector(targetId);
+      if (targetElement) {
+        window.scrollTo({
+          top: targetElement.offsetTop - 80,
+          behavior: 'smooth'
+        });
+      }
+    });
+  });
+});
+</script>
+
+</body>
+</html>
